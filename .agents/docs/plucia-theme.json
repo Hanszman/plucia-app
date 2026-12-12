@@ -1,0 +1,39 @@
+{
+  "primary": {
+    "strong": "#6E1121",
+    "default": "#93172C",
+    "neutral": "#F3DCE1"
+  },
+  "secondary": {
+    "strong": "#361D0B",
+    "default": "#49270F",
+    "neutral": "#F2E5DB"
+  },
+  "base": {
+    "strong": "#59493D",
+    "default": "#897364",
+    "neutral": "#E7E0D8"
+  },
+  "success": {
+    "strong": "#25452D",
+    "default": "#386648",
+    "neutral": "#DEE9DC"
+  },
+  "danger": {
+    "strong": "#760E19",
+    "default": "#AB2434",
+    "neutral": "#F7DEE1"
+  },
+  "warning": {
+    "strong": "#56350C",
+    "default": "#815215",
+    "neutral": "#F5E7CC"
+  },
+  "info": {
+    "strong": "#293F4A",
+    "default": "#405F70",
+    "neutral": "#DFEAED"
+  },
+  "backgroundColor": "#F7F3EE",
+  "textColor": "#49270F"
+}
