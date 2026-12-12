@@ -1,8 +1,10 @@
 # Plano de implementação · P’Lúcia Artesanatos
 
+Leia o [mapa dos 23 prints](../docs/prototipo-e-telas.md) para os requisitos por tela e as [regras de negócio](../docs/regras-de-negocio.md) para os campos, operações, validações e cenários de aceite. Os scripts de fundação já estão no `package.json`.
+
 ## Objetivo e escopo
 
-Apresentar o trabalho do ateliê e levar o visitante a uma conversa de encomenda pelos canais das proprietárias. O MVP terá catálogo responsivo de biscoitos, cookies e bonecas, páginas institucionais e um painel para manutenção dos produtos e das fotos oficiais. Kits e outros mimos entram quando o sortimento for confirmado. A sacola com envio por WhatsApp é a proposta de fluxo baseada no protótipo. Carrinho com pagamento, estoque, frete automatizado e acompanhamento de pedidos ficam fora do MVP.
+Apresentar o trabalho do ateliê e levar o visitante a uma conversa de encomenda pelos canais das proprietárias. O MVP terá catálogo responsivo de biscoitos, cookies e bonecas, páginas institucionais e um painel para configurar todo o catálogo, incluindo categorias, produtos, textos, destaques, preços, unidades de venda, status e fotos oficiais no Vercel Blob. Kits e outros mimos entram quando o sortimento for confirmado. A sacola com envio por WhatsApp é a proposta de fluxo baseada no protótipo. Carrinho com pagamento, estoque, frete automatizado e acompanhamento de pedidos ficam fora do MVP.
 
 ## Páginas e jornadas
 
@@ -25,7 +27,7 @@ Se a sacola persistir no navegador, grave somente IDs e quantidades. Antes da re
 1. **Fundação** — iniciar os dois repositórios com stack definida, lockfiles, scripts, CI e configurações por ambiente. Montar shell, navegação, rotas e layout responsivo. Integrar o tema Hans UI e testar a renderização de botões, cards e modais.
 2. **Catálogo público** — implementar schema e seed demonstrativo na API, leitura pública e contrato Swagger. Implementar filtros, cards, detalhe com URL direta e estados assíncronos. Mostrar apenas conteúdo publicado.
 3. **Páginas e encomenda** — implementar Início, Sobre e Contato. Após validar o fluxo de sacola, integrar quantidade, revisão, cópia e envio pelo WhatsApp. Usar textos e material provisório identificados nos ambientes de desenvolvimento.
-4. **Admin e mídia** — integrar login, sessão e logout. Entregar CRUD, publicação, prévias, upload, substituição, ordem e capa. Testar renovação de página, link direto, falha de upload e transição de rascunho para catálogo público.
+4. **Admin e mídia** — integrar login, sessão e logout. Entregar gestão de categorias e produtos, configuração comercial, publicação, arquivamento, recuperação de rascunho e galeria com upload ao Vercel Blob, prévia, ordem e capa. Testar renovação de página, link direto, edição concorrente, falha de upload e transição de rascunho para catálogo público.
 5. **Homologação e Vercel** — testar em celular, desktop e teclado. Verificar contraste, legibilidade, imagens otimizadas, metadados e navegação por URL direta. Conectar projetos Vercel separados, encaminhar `/api/v1` antes do fallback da SPA e reservar banco e storage próprios por ambiente. Testar cookies, saúde, login e mídia em preview antes da publicação.
 
 ## Critérios de aceite
